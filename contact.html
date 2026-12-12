@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact | Inquix</title>
+<meta name="description" content="Tell Inquix about your business challenge and request a consultation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="inquix-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="index.html"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="22" cy="22" r="16" fill="none" stroke="var(--ink)" stroke-width="5"/><circle cx="22" cy="22" r="4.5" fill="var(--blue)"/><path d="M33.5 33.5L41 41" stroke="var(--ink)" stroke-width="5" stroke-linecap="round"/><circle cx="41" cy="41" r="5.5" fill="#f2b632" stroke="var(--ink)" stroke-width="2.5"/></svg><span>Inquix</span></a>
+<nav><a href="index.html">Home</a><a href="services.html">Services</a><a href="Approach.html">Approach</a><a href="about.html">About</a><a href="contact.html" aria-current="page" class="btn">Contact</a></nav>
+<button class="menu-toggle" id="menu-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+</div><div class="mobile-nav" id="mobile-nav"><a href="index.html">Home</a><a href="services.html">Services</a><a href="Approach.html">Approach</a><a href="about.html">About</a><a href="contact.html">Contact</a></div></header>
+<main id="top">
+<div class="phero"><div class="wrap"><h1>Tell us about your business.</h1><p>Describe what you are dealing with and what you would like to improve or automate. We will reply by email to discuss how we can help.</p></div></div>
+<section><div class="wrap cgrid">
+<form action="https://formsubmit.co/srivaishnaviakkaraju@inquixconsulting.com" method="POST" class="cform">
+<input type="hidden" name="_subject" value="New Consultation Request - Inquix">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="https://inquixconsulting.com/thankyou.html">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<label>Your name<input type="text" name="name" required></label>
+<label>Email address<input type="email" name="email" required></label>
+<label>Business type<input type="text" name="business" placeholder="For example retail, manufacturing or services"></label>
+<label>Where are you in your business journey?<select name="size">
+<option value="">Select one</option>
+<option value="Entrepreneur">Entrepreneur</option>
+<option value="Just Starting Out">Just starting out</option>
+<option value="Running but facing challenges">Running but facing challenges</option>
+<option value="Growing but need clarity">Growing but need clarity</option>
+<option value="Established but want to improve">Established but want to improve</option>
+</select></label>
+<label>What would you like help with?<select name="interest">
+<option value="">Select one</option>
+<option value="Business analysis">Business analysis</option>
+<option value="AI agent teams">AI agent teams</option>
+<option value="Business model automation">Business model automation</option>
+<option value="WhatsApp and email automation">WhatsApp and email automation</option>
+<option value="Dashboards">Performance dashboards</option>
+<option value="Not sure yet">Not sure yet</option>
+</select></label>
+<label>Briefly describe your business challenge<textarea name="message"></textarea></label>
+<button type="submit" class="btn">Request a consultation</button>
+</form>
+<aside>
+<h2>Prefer to email us?</h2>
+<p>Write to us directly and we will reply as soon as we can.</p>
+<a class="btn" href="mailto:srivaishnaviakkaraju@inquixconsulting.com">Email us</a>
+<svg class="ill" style="margin-top:36px" viewBox="0 0 320 220" role="img" aria-label="A message being sent"><rect class="m l" x="20" y="24" width="170" height="70" rx="16"/><path class="l" d="M50 94l-10 24 32-24M44 50h110M44 68h70"/><rect class="s l" x="130" y="120" width="170" height="70" rx="12"/><path class="l" d="M130 132l85 36 85-36"/><circle class="g l" cx="270" cy="40" r="22"/><path class="l" d="M260 40l8 8 14-16"/></svg>
+</aside>
+</div></section>
+</main>
+<footer><div class="wrap">© 2026 Inquix</div></footer>
+<script src="main.js"></script>
+<script>
+var p=new URLSearchParams(location.search),h=p.get('hours');
+if(h){var t=document.querySelector('textarea[name=message]');if(t&&!t.value){t.value='My team spends about '+h+' hours a week on routine work and I would like to explore automating part of it.'}}
+</script>
+</body>
+</html>
