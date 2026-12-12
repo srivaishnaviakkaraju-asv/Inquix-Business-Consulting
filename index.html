@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Inquix | Business analysis and AI automation for growing businesses</title>
+<meta name="description" content="Inquix reviews how your business performs, then sets up AI agents and automations to handle routine work, with approvals and limits you control.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="inquix-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="index.html"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="22" cy="22" r="16" fill="none" stroke="var(--ink)" stroke-width="5"/><circle cx="22" cy="22" r="4.5" fill="var(--blue)"/><path d="M33.5 33.5L41 41" stroke="var(--ink)" stroke-width="5" stroke-linecap="round"/><circle cx="41" cy="41" r="5.5" fill="#f2b632" stroke="var(--ink)" stroke-width="2.5"/></svg><span>Inquix</span></a>
+<nav><a href="index.html" aria-current="page">Home</a><a href="services.html">Services</a><a href="Approach.html">Approach</a><a href="about.html">About</a><a href="contact.html" class="btn">Contact</a></nav>
+<button class="menu-toggle" id="menu-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+</div><div class="mobile-nav" id="mobile-nav"><a href="index.html">Home</a><a href="services.html">Services</a><a href="Approach.html">Approach</a><a href="about.html">About</a><a href="contact.html">Contact</a></div></header>
+<main id="top">
+<div class="hero"><div class="wrap">
+<div>
+<h1><span class="ln">Know your numbers.</span> <span class="ln">Automate the routine.</span> <span class="ln">Keep full control.</span></h1>
+<p class="lead">Inquix reviews how your business really performs, then sets up AI agents that do the repeat work for you, inside rules you set. Built for businesses with up to 5,000 employees.</p>
+<a class="btn" href="contact.html">Book a consultation</a> <a href="services.html" style="margin-left:18px;font-weight:600">See our services</a>
+</div>
+<div <div class="chart" aria-label="Example AI team">
+<small>Meet a sample AI team. Click a role to watch it work.</small>
+<span class="token" id="token" aria-hidden="true"></span>
+<div class="owner">You, the owner</div>
+<div class="roles" id="roles">
+<button aria-pressed="true" data-k="a">Analyst</button><button aria-pressed="false" data-k="o">Operations</button><button aria-pressed="false" data-k="s">Sales</button><button aria-pressed="false" data-k="f">Finance</button>
+</div>
+<div id="panel" aria-live="off"></div>
+</div>
+</div></div>
+
+<section style="padding-top:24px"><div class="wrap"><h2>Who we work with</h2><div class="who"><div><h3>Owners and entrepreneurs</h3><p>Up to about 50 people. You make most decisions yourself and your time is the bottleneck. We find the work that can come off your plate and set it up simply.</p></div><div><h3>Growing businesses</h3><p>50 to 1,000 people. Your processes have outgrown spreadsheets and memory. We map how work flows and automate the repeat steps.</p></div><div><h3>Established businesses</h3><p>1,000 to 5,000 people. You have teams, systems and approval chains. We design automation that fits them, with controls and reporting your managers can trust.</p></div></div></div></section>
+
+<section><div class="wrap"><h2>How we approach the work</h2><div class="figs"><figure style="margin:0"><img class="pic" src="images/decisions.svg" alt="" width="400" height="300"><h3>We start with your numbers</h3><p>Before we suggest any tool, we study how your business earns, spends and delivers. Automation goes only where that analysis shows it will help.</p></figure><figure style="margin:0"><img class="pic" src="images/performance.svg" alt="" width="400" height="300"><h3>You see everything</h3><p>A live view shows business results next to what your AI agents have done, so nothing happens out of sight.</p></figure><figure style="margin:0"><img class="pic" src="images/conversation.svg" alt="" width="400" height="300"><h3>We say when not to automate</h3><p>Some work needs a person. We tell you which tasks to automate, which to keep with your team, and which to leave alone.</p></figure></div></div></section>
+<section id="services"><div class="wrap"><h2>What we do</h2><p style="color:var(--muted);max-width:40em;margin-top:14px">Five services that fit together. If you are not sure where to begin, start with a business review.</p><div class="tease"><div><h3>Business review</h3><p>We study how your business earns, spends and delivers, and give you a ranked list of improvements.</p></div><div><h3>Process automation</h3><p>We automate repeat steps in selling, delivering and getting paid, such as quotes, onboarding and invoicing.</p></div><div><h3>AI agent teams</h3><p>AI agents with set roles that read, draft and propose next steps on work that varies, with your approval where it matters.</p></div><div><h3>WhatsApp and email automation</h3><p>Customer messages answered and followed up on the channels your customers already use.</p></div><div><h3>Business dashboards</h3><p>One live view of revenue, costs, pipeline and delivery, next to what your automations are doing.</p></div></div><p style="margin-top:28px"><a class="btn" href="services.html">See all services</a></p></div></section>
+
+<section id="control"><div class="wrap"><div class="gov"><div><h2>You stay in control</h2><p>AI agents work inside rules you set. Important actions wait for your approval. Spending is capped. Every action is recorded, so you can always see what happened and why.</p></div><svg class="ill" viewBox="0 0 320 220" role="img" aria-label="Agent request passes an approval gate before action"><rect class="b l" x="10" y="80" width="80" height="50" rx="10"/><text x="50" y="110" text-anchor="middle" style="fill:#fff">Agent asks</text><rect class="g l" x="120" y="60" width="80" height="90" rx="10"/><text x="160" y="100" text-anchor="middle">You</text><text x="160" y="118" text-anchor="middle">approve</text><rect class="m l" x="230" y="80" width="80" height="50" rx="10"/><text x="270" y="110" text-anchor="middle">Action</text><path class="l" d="M92 105h26M112 97l6 8-6 8M202 105h26M222 97l6 8-6 8"/><rect class="s l" x="40" y="168" width="240" height="26" rx="8"/><text x="160" y="186" text-anchor="middle">Spend limit and activity log</text></svg></div></div></section>
+
+<section><div class="wrap"><h2>Examples of what we can set up</h2><div class="ex"><p><b>Weekly report.</b> An analyst agent collects your sales and cost figures and sends you a plain summary every Monday.</p><p><b>Overdue invoices.</b> A finance agent reminds late-paying customers and tells you which ones need a personal call.</p><p><b>New enquiries.</b> A sales agent replies to enquiries on WhatsApp and email and drafts quotes for you to approve.</p><p><b>Job scheduling.</b> An operations agent tracks orders, spots delays and keeps suppliers and customers updated.</p></div></div></section>
+
+<section id="approach"><div class="wrap"><h2>How we work</h2><div class="steps"><div><h3>Understand</h3><p>How the business runs today.</p></div><div><h3>Diagnose</h3><p>Where time and money are lost.</p></div><div><h3>Investigate</h3><p>Why the problems happen.</p></div><div><h3>Implement</h3><p>Practical fixes, with automation where it helps.</p></div></div><p style="margin-top:28px"><a class="btn" href="Approach.html">See our approach</a></p></div></section>
+
+<section id="faq"><div class="wrap"><h2>Common questions</h2><div style="margin-top:28px;border-top:2px solid var(--ink)"><details><summary>What exactly does Inquix do?</summary><p>We review how your business operates, find where time and money are lost, and then set up AI agents and automations to handle the routine work. You keep control through approvals, spending limits and a record of every action.</p></details><details><summary>Do I need technical staff?</summary><p>No. We design, build and test the setup with you, and explain it in plain language.</p></details><details><summary>Will AI agents act without my approval?</summary><p>Only where you allow it. Anything important, such as messaging a new client or spending money, can wait for your approval.</p></details><details><summary>Which tools do you work with?</summary><p>Wherever possible we work with what you already use, such as spreadsheets, accounting software, email and WhatsApp Business.</p></details><details><summary>What if automation is not right for part of my business?</summary><p>We will tell you. The business review shows which tasks to automate, which to keep with your team, and which to leave alone.</p></details><details><summary>How do we start, and what does it cost?</summary><p>Book a consultation and tell us about your business. We agree the scope and the cost with you in writing before any work begins.</p></details></div></div></section>
+
+<section id="calculator"><div class="wrap"><div class="calc">
+<div><h2>How much time could automation give back?</h2><p>Estimate the hours your team spends each week on routine work. Move the sliders to see a rough monthly figure.</p>
+<form class="sliders" onsubmit="return false">
+<label>Invoicing and payment follow-ups <output id="o1">3</output> hrs<input type="range" id="h1" min="0" max="30" value="3"></label>
+<label>Customer messages <output id="o2">5</output> hrs<input type="range" id="h2" min="0" max="30" value="5"></label>
+<label>Reports and data entry <output id="o3">4</output> hrs<input type="range" id="h3" min="0" max="30" value="4"></label>
+<label>Scheduling and coordination <output id="o4">3</output> hrs<input type="range" id="h4" min="0" max="30" value="3"></label>
+<div class="rate"><label>Cost of one working hour<input type="number" id="rate" min="0" value="500"></label><label>Currency<select id="cur"><option>₹</option><option>$</option><option>£</option><option>€</option></select></label></div>
+</form></div>
+<div class="result" aria-live="polite"><p class="small">Estimated time back each month</p><p class="big" id="rh">0 hours</p><p class="small">Estimated value each month</p><p class="big" id="rv">0</p>
+<p class="note">This is an illustration, not a promise. It assumes automation takes over 40 to 60% of this work. Your real figure depends on your processes, which a business review measures.</p>
+<a class="btn" id="rcta" href="contact.html">Discuss my numbers</a></div>
+</div></div></section>
+<section><div class="wrap"><div class="cta"><div><h2>Tell us what takes up your week.</h2><p>We will tell you what can be automated, what should stay with your team, and where to start.</p></div><a class="btn" href="contact.html">Book a consultation</a></div></div></section>
+</main>
+<footer><div class="wrap">© 2026 Inquix</div></footer>
+<script src="main.js"></script><script>
+var R={
+a:["Analyst agent","Compares this week’s sales with last month and flags what changed.","Summary sent to you","ok"],
+o:["Operations agent","Notices a late supplier delivery and updates the job schedule.","Change logged","ok"],
+s:["Sales agent","Drafts a quote for a new client.","Waiting for your approval","wait"],
+f:["Finance agent","Sends a polite reminder for an overdue invoice.","Sent within your limits","ok"]};
+var order=['a','o','s','f'],idx=0,timer,panel=document.getElementById('panel'),btns=document.querySelectorAll('#roles button');
+var chart=document.querySelector('.chart'),owner=document.querySelector('.owner'),tok=document.getElementById('token'),tt=[];
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)tok.hidden=true;
+function pos(el){var r=el.getBoundingClientRect(),c=chart.getBoundingClientRect(),y=(el===owner)?r.bottom-c.top+4:r.top-c.top-22;return 'translate('+(r.left-c.left+r.width/2-9)+'px,'+y+'px)'}
+function run(k){tt.forEach(clearTimeout);tt=[];if(tok.hidden)return;
+tok.style.transition='none';tok.style.transform=pos(owner);tok.style.opacity=1;
+tt.push(setTimeout(function(){tok.style.transition='transform 1.3s cubic-bezier(.6,0,.3,1)';tok.style.transform=pos(document.querySelector('#roles [data-k='+k+']'))},60));
+if(k==='s')tt.push(setTimeout(function(){tok.style.transform=pos(owner)},2600))}
+function show(k){btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.k===k)});var r=R[k];
+panel.innerHTML='<b>'+r[0]+'</b>'+r[1]+'<br><span class="chip '+r[3]+'">'+r[2]+'</span><br><small>Example only. Anything important waits for your approval.</small>';run(k)}
+btns.forEach(function(b){b.addEventListener('click',function(){clearInterval(timer);panel.setAttribute('aria-live','polite');show(b.dataset.k)})});
+show('a');
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){timer=setInterval(function(){idx=(idx+1)%4;show(order[idx])},4800)}
+</script>
+<script>
+(function(){var ids=['h1','h2','h3','h4'];function f(){var t=0;ids.forEach(function(id,i){var v=+document.getElementById(id).value;document.getElementById('o'+(i+1)).textContent=v;t+=v});
+var lo=Math.round(t*4.33*.4),hi=Math.round(t*4.33*.6),r=+document.getElementById('rate').value||0,c=document.getElementById('cur').value,n=function(x){return x.toLocaleString()};
+document.getElementById('rh').textContent=lo+' to '+hi+' hours';document.getElementById('rv').textContent=c+n(lo*r)+' to '+c+n(hi*r);
+document.getElementById('rcta').href='contact.html?hours='+t}
+document.querySelectorAll('#calculator input,#calculator select').forEach(function(e){e.addEventListener('input',f)});f()})();
+</script>
+</body>
+</html>
